@@ -9,6 +9,7 @@ find and read it easily. Each agent has its own folder at the top level.
 |---|---|---|
 | [`datacenter/`](datacenter/) | Datacenter / EAiQ | Next.js 15 web app (EAi screens and command centre), data centre ontology, and an earlier code snapshot |
 | [`ai-operations/`](ai-operations/) | AI Operations (AIOps) | AI Operations Control Tower: React and TypeScript console for service assurance, correlation, prediction, digital twin and agentic playbooks, with 24 CSV data sheets |
+| [`antipiracy/`](antipiracy/) | Anti-Piracy | S. Chand Anti-Piracy Command Center: Next.js 15 and TypeScript app for discovery, case workflow, evidence, legal approval, notices, enforcement and reappearance monitoring |
 
 ## How to read this repository
 
