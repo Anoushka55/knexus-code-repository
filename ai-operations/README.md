@@ -1,8 +1,14 @@
 # AI Operations (AIOps) agent
 
-This folder holds the AI Operations agent code. It is the "AI Operations Control Tower"
-from `strata-resolve-ai-main.zip`: an enterprise AIOps console for managed telecom and
-IT services. It shows the path from raw operational signal to autonomous action:
+This folder holds the AI Operations agent code in two parts:
+
+- **`app/`** is the "AI Operations Control Tower" from `strata-resolve-ai-main.zip`:
+  an enterprise AIOps console for managed telecom and IT services.
+- **`knexus-console/`** is the AI SRE Operations (AIOps) console cut from the KNexus
+  platform (`knexus/`), with its Python data scripts for the congestion and fibre-cut
+  screens. Read [`knexus-console/README.md`](knexus-console/README.md) for its file map.
+
+The main app shows the path from raw operational signal to autonomous action:
 
 > Discover → Map → Observe → Correlate → Predict → Simulate → Act → Update
 

@@ -1,8 +1,12 @@
 # Anti-Piracy agent
 
-This folder holds the Anti-Piracy agent code. It is the "S. Chand Anti-Piracy Command
-Center" from `antipiracy-main.zip`: an IP protection and enforcement prototype with a
-closed-loop workflow:
+This folder holds the Anti-Piracy agent code in two parts:
+
+- **`app/`** is the "S. Chand Anti-Piracy Command Center" from `antipiracy-main.zip`.
+- **`knexus-console/`** is the same prototype as ported into the KNexus platform
+  (`knexus/`). Read [`knexus-console/README.md`](knexus-console/README.md) for its file map.
+
+The prototype is an IP protection and enforcement app with a closed-loop workflow:
 
 > Discover → Investigate → Validate → Evidence → Legal approval → Enforce → Track →
 > Escalate → Monitor → Reappearance → Reopen → Close → Learn

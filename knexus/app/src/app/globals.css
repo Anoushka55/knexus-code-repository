@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --brand-blue: #1a3a8f;
+    --brand-navy: #0f172a;
+    --brand-soft: #eaf1ff;
+    --text-primary: #1e293b;
+    --text-secondary: #64748b;
+    --border-default: #e2e8f0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white text-slate-800 antialiased;
+    font-family: var(--font-inter), system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .no-scrollbar {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  /*
+   * Assessment report printing.
+   *
+   * There is no PDF library in this project, so the export is the browser's own
+   * Save as PDF. That means the chrome has to be removed here rather than by
+   * rendering a different tree — including the ChatBot, which is mounted in the
+   * root layout and so cannot be opted out of per route.
+   */
+  .assessment-report {
+    --report-print: 1;
+  }
+
+  .hero-gradient {
+    background:
+      radial-gradient(ellipse 70% 55% at 50% 30%, rgba(255, 255, 255, 0.92) 0%, transparent 70%),
+      radial-gradient(ellipse 55% 50% at 10% 25%, rgba(139, 92, 246, 0.08) 0%, transparent 65%),
+      radial-gradient(ellipse 55% 50% at 90% 20%, rgba(59, 130, 246, 0.09) 0%, transparent 65%),
+      radial-gradient(ellipse 45% 40% at 78% 8%, rgba(245, 158, 11, 0.05) 0%, transparent 60%),
+      linear-gradient(180deg, #f3f4fd 0%, #f6f4fc 45%, #eeebfa 100%);
+  }
+}
+
+@media print {
+  /* Chrome that must never reach the page. ChatBot is mounted globally in the
+     root layout, so it can only be removed from here. */
+  header,
+  footer,
+  nav[aria-label="Assessment steps"],
+  [data-chatbot],
+  .print\:hidden {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff;
+  }
+
+  /* Charts are the point of the report — keep their fills. */
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* The shell is a two-column grid on screen; the report is one column. */
+  .assessment-report {
+    max-width: none;
+  }
+
+  @page {
+    margin: 14mm;
+  }
+}
+
+/*
+ * The assessment results cockpit.
+ *
+ * The page has to resolve inside one desktop viewport, which means `main`
+ * cannot keep its min-height and the footer cannot sit below it. Both live in
+ * an ancestor layout that is prerendered, so this is driven from CSS off a
+ * marker the cockpit renders — deterministic at first paint, with no hydration
+ * flash and no layout shift.
+ */
+@media (min-width: 1024px) {
+  body:has([data-cockpit]) main {
+    height: calc(100vh - 4rem);
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  body:has([data-cockpit]) footer {
+    display: none;
+  }
+}
