@@ -1,0 +1,7 @@
+customer_id,customer_name,segment,contracted_sla,sites,subscribed_services
+Enterprise-A,Enterprise-A,"BFSI, 240 branches",Platinum 99.9%,Mumbai-01 | Mumbai-05 | Pune-02,SD-WAN | MPLS / VPN | Managed Cloud | Smartflo | Managed Firewall
+Enterprise-B,Enterprise-B,"IT Services, 60 offices",Gold 99.5%,Bengaluru-03 | Hyderabad-06,SD-WAN | Internet Leased Line | SIP Trunk | Managed Cloud | Endpoint Security
+Enterprise-C,Enterprise-C,"Manufacturing, 85 plants",Platinum 99.9%,Mumbai-01 | Delhi-04,SD-WAN | MPLS / VPN | Managed Wi-Fi | Managed Firewall | SOC Monitoring
+Enterprise-D,Enterprise-D,"Retail, 410 stores",Gold 99.5%,Pune-02,Smart Internet | Managed Wi-Fi | Enterprise Voice | Backup / Disaster Recovery
+Enterprise-E,Enterprise-E,"Healthcare, 30 hospitals",Platinum 99.9%,Bengaluru-03 | Chennai-07,Internet Leased Line | SIP Trunk | Managed Cloud | Endpoint Security | Backup / Disaster Recovery
+Enterprise-F,Enterprise-F,"Logistics, 150 hubs",Silver 99.0%,Delhi-04 | Kolkata-08,SD-WAN | Cloud Connect | Smartflo | Managed Firewall

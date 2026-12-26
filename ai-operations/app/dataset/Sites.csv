@@ -1,0 +1,9 @@
+site_id,site_name,city,region,customers,components
+Mumbai-01,Mumbai-01,Mumbai,West,Enterprise-A | Enterprise-C,WAN-EDGE-MUM-07 | MPLS-PE-MUM-02 | SBC-MUM-01 | FW-MUM-03
+Mumbai-05,Mumbai-05,Mumbai,West,Enterprise-A,WAN-EDGE-MUM-12
+Pune-02,Pune-02,Pune,West,Enterprise-A | Enterprise-D,WAN-EDGE-PUN-03 | CLD-NODE-PUN-04 | CLD-NODE-PUN-05 | WLC-PUN-01
+Bengaluru-03,Bengaluru-03,Bengaluru,South,Enterprise-B | Enterprise-E,WAN-EDGE-BLR-05 | CLD-NODE-BLR-02 | SBC-BLR-02
+Delhi-04,Delhi-04,New Delhi,North,Enterprise-C | Enterprise-F,FW-DEL-01 | EP-DEL-2291 | EP-DEL-2317
+Hyderabad-06,Hyderabad-06,Hyderabad,South,Enterprise-B,
+Chennai-07,Chennai-07,Chennai,South,Enterprise-E,
+Kolkata-08,Kolkata-08,Kolkata,East,Enterprise-F,

@@ -1,0 +1,17 @@
+service_id,service_name,domain,sla_target,criticality,health_score,status,sla_risk,active_problems,worst_severity
+SVC-SDWAN,SD-WAN,Enterprise Connectivity,"99.5% availability, loss under 1%",Critical,24,At Risk,At Risk,1,P1
+SVC-ILL,Internet Leased Line,Enterprise Connectivity,99.9% availability,Critical,100,Healthy,Within SLA,0,
+SVC-SMARTNET,Smart Internet,Enterprise Connectivity,99.5% availability,High,100,Healthy,Within SLA,0,
+SVC-MPLS,MPLS / VPN,Enterprise Connectivity,"99.9% availability, latency under 60ms",Critical,82,Degraded,At Risk,1,P1
+SVC-MCLOUD,Managed Cloud,Cloud,"99.9% availability, p95 under 800ms",Critical,61,At Risk,At Risk,1,P2
+SVC-CCONN,Cloud Connect,Cloud,99.9% availability,High,93,Healthy,At Risk,0,P2
+SVC-BDR,Backup / Disaster Recovery,Cloud,"RPO 15m, RTO 4h",High,100,Healthy,Within SLA,0,
+SVC-SFLO,Smartflo,Communication,99.9% call completion,Critical,87,Healthy,At Risk,0,P1
+SVC-SIP,SIP Trunk,Communication,"99.9% availability, MOS above 4.0",Critical,82,Degraded,At Risk,1,P2
+SVC-EVOICE,Enterprise Voice,Communication,99.5% availability,High,93,Healthy,At Risk,0,P2
+SVC-MWIFI,Managed Wi-Fi,Managed Infrastructure,99.5% AP availability,High,95,Healthy,Within SLA,1,P3
+SVC-NOC,Network Operations,Managed Infrastructure,P1 response under 15m,Critical,100,Healthy,Within SLA,0,
+SVC-IMON,Infrastructure Monitoring,Managed Infrastructure,99.9% collector uptime,Standard,100,Healthy,Within SLA,0,
+SVC-MFW,Managed Firewall,Cybersecurity,"99.9% availability, policy sync under 5m",Critical,52,At Risk,Within SLA,1,P1
+SVC-SOC,SOC Monitoring,Cybersecurity,Critical triage under 10m,Critical,87,Healthy,Within SLA,0,P1
+SVC-EPS,Endpoint Security,Cybersecurity,99% agent coverage,High,71,Degraded,Within SLA,0,P1

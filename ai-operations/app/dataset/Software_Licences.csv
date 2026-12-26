@@ -1,0 +1,6 @@
+licence_id,product,type,entitled,consumed,utilisation_pct,over_entitled,renewal_date,annual_cost,ci_ids
+LIC-EPAGENT,Endpoint protection agent,Per-device,1200,1180,98.3,no,2026-12-01,1440000,EP-DEL-2317
+LIC-SDWANCTRL,SD-WAN controller licence,Subscription,20,18,90,no,2027-03-26,2200000,WAN-EDGE-MUM-07 | WAN-EDGE-MUM-12 | WAN-EDGE-PUN-03 | WAN-EDGE-BLR-05
+LIC-FWTHREAT,Firewall threat intelligence subscription,Subscription,4,4,100,no,2026-10-27,980000,FW-DEL-01 | FW-MUM-03
+LIC-VOICEREC,Voice quality recording licence,Per-device,500,520,104,yes,2027-01-25,610000,SBC-BLR-02 | SBC-MUM-01
+LIC-WLCCAP,Wireless controller AP capacity licence,Perpetual,64,52,81.3,no,2027-08-28,120000,WLC-PUN-01

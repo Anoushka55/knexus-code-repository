@@ -1,0 +1,7 @@
+action_id,action_title,verdict,findings
+ACT-101,Fail over critical traffic to secondary WAN path,Safe with warning,Failover succeeds; the secondary circuit reaches about 79% utilisation with no headroom for load growth. | Recommend a capacity review of the secondary path before relying on it for an extended period.
+ACT-102,Scale compute tier and rebalance workload,Unsafe,"CHG-7745 is scheduled to take CLD-NODE-PUN-05 out of service, removing the peer node this action would rebalance onto. | Reschedule this action to after CHG-7745 completes, or delay the change first."
+ACT-103,Isolate affected endpoint and escalate to SOC,Safe,No conflicting scheduled changes or capacity constraints found for this action.
+ACT-104,Re-home SIP trunk to secondary SBC,Safe,No conflicting scheduled changes or capacity constraints found for this action.
+ACT-105,Stagger access point re-association,Safe,No conflicting scheduled changes or capacity constraints found for this action.
+ACT-106,Monitor provider edge latency,Safe,Manual action; the digital twin model is not engaged.

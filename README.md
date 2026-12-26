@@ -8,6 +8,7 @@ find and read it easily. Each agent has its own folder at the top level.
 | Folder | Agent | What is inside |
 |---|---|---|
 | [`datacenter/`](datacenter/) | Datacenter / EAiQ | Next.js 15 web app (EAi screens and command centre), data centre ontology, and an earlier code snapshot |
+| [`ai-operations/`](ai-operations/) | AI Operations (AIOps) | AI Operations Control Tower: React and TypeScript console for service assurance, correlation, prediction, digital twin and agentic playbooks, with 24 CSV data sheets |
 
 ## How to read this repository
 

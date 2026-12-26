@@ -1,0 +1,15 @@
+integration_id,name,category,direction,vendor_label,status,auth_method,last_sync_minutes_ago,records_24h,error_rate_pct,objects
+INT-SNOW,ServiceNow,ITSM,Bidirectional,ServiceNow (ITSM & CMDB),Connected,OAuth 2.0,5,182,0.4,Incident | Change Request | CMDB CI | Relationship
+INT-TEAMS,Microsoft Teams,Collaboration,Outbound,Microsoft Teams,Connected,OAuth 2.0,2,64,0,Notification | Incident card
+INT-SLACK,Slack,Collaboration,Outbound,Slack,Connected,OAuth 2.0,3,41,0,Notification
+INT-PAGERDUTY,PagerDuty,On-call,Outbound,PagerDuty,Connected,API token,4,23,0,Incident | Escalation
+INT-SMTP,Email (SMTP),Collaboration,Outbound,Email (SMTP),Connected,Service account,30,96,0.2,Notification | Digest
+INT-SYSLOG,Syslog collector,Observability,Inbound,Syslog collector,Connected,Syslog/TLS,1,1970,0.1,Event
+INT-NETFLOW,NetFlow collector,Observability,Inbound,NetFlow collector,Connected,Service account,1,5840,0.3,Event | Telemetry
+INT-SNMP,SNMP poller,Discovery & CMDB,Inbound,SNMP poller,Connected,SNMPv3,15,1310,0.2,CMDB CI | Telemetry
+INT-LLDP,LLDP/CDP topology crawl,Discovery & CMDB,Inbound,LLDP/CDP collector,Connected,SNMPv3,30,900,0.1,CMDB Relationship
+INT-VCENTER,vCenter,Cloud,Inbound,vCenter,Connected,Service account,10,1200,0.1,CMDB CI | Telemetry
+INT-CLOUDWATCH,AWS CloudWatch,Cloud,Inbound,AWS CloudWatch,Connected,API token,5,1100,0.2,Telemetry
+INT-AZUREMON,Azure Monitor,Observability,Inbound,Azure Monitor,Degraded,OAuth 2.0,5,820,6.4,Telemetry
+INT-EDR,EDR platform,Security,Inbound,EDR platform,Connected,API token,5,540,0.3,Event | Case
+INT-SIEM,SIEM,Security,Bidirectional,SIEM,Connected,API token,5,760,0.2,Event | Case

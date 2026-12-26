@@ -1,0 +1,9 @@
+ticket_id,problem_id,system,created_at,state,assignment_group,cmdb_ci,urgency,impact,last_work_note
+INC0012340,INC-4417,ServiceNow,2026-08-28 13:16:00,In Progress,Network Operations,WAN-EDGE-MUM-07,1,1,Correlated 23 events into INC-4417. Probable root cause: Primary WAN path degradation (93% confidence).
+INC0012347,INC-4418,ServiceNow,2026-08-28 13:28:00,On Hold,Security Operations (SOC),EP-DEL-2291,1,1,Correlated 18 events into INC-4418. Probable root cause: Coordinated security anomaly (88% confidence).
+INC0012354,INC-4420,ServiceNow,2026-08-28 13:34:00,New,Cloud Operations,CLD-NODE-PUN-04,2,2,Correlated 14 events into INC-4420. Probable root cause: Compute capacity saturation (91% confidence).
+INC0012361,INC-4419,ServiceNow,2026-08-28 12:59:00,In Progress,Voice Operations,SBC-BLR-02,2,2,Correlated 3 events into INC-4419. Probable root cause: Upstream transport jitter (79% confidence).
+INC0012368,INC-4421,ServiceNow,2026-08-28 12:34:00,New,Infrastructure Operations,WLC-PUN-01,3,3,Correlated 3 events into INC-4421. Probable root cause: Controller association backlog (74% confidence).
+INC0012375,INC-4416,ServiceNow,2026-08-28 13:10:00,In Progress,Network Operations,MPLS-PE-MUM-02,3,3,Correlated 3 events into INC-4416. Probable root cause: Shared upstream transport segment (68% confidence).
+INC0012382,INC-4415,ServiceNow,2026-08-28 10:28:00,Resolved,Cloud Operations,CLD-NODE-BLR-02,3,3,Correlated 9 events into INC-4415. Probable root cause: Transient peering session reset (82% confidence).
+INC0012389,INC-4414,ServiceNow,2026-08-28 09:16:00,Resolved,Cloud Operations,CLD-NODE-BLR-02,3,3,Correlated 6 events into INC-4414. Probable root cause: Backup job contention (85% confidence).

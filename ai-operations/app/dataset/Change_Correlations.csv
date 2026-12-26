@@ -1,0 +1,9 @@
+problem_id,change_id,relation,minutes_before_problem,likelihood,reasoning
+INC-4417,CHG-7702,Same CI,8594,Possible,Scheduled firmware upgrade to clear a known CRC-error defect. The upgrade failed partway and rolled back automatically; the CMDB record was not corrected afterwards.
+INC-4418,CHG-7731,Upstream CI,40,Possible,Widened inbound policy for a partner IP range ahead of a vendor integration. The anomalous source range in INC-4418 sits adjacent to the newly permitted range.
+INC-4418,CHG-7640,Downstream CI,866,Possible,Security patch applied to the standby core switch during a low-traffic window.
+INC-4419,CHG-7750,Same CI,1537,Possible,Codec preference change rolled back after a trial window showed no quality benefit.
+INC-4421,CHG-7623,Same CI,612,Possible,Applied the renewed AP capacity licence.
+INC-4416,CHG-7709,Same CI,3148,Possible,"Added BGP community tags for a new customer VPN, unrelated to the current latency drift."
+INC-4415,CHG-7618,Same CI,406,Possible,Shifted the nightly backup window by 30 minutes.
+INC-4414,CHG-7618,Same CI,334,Likely,Shifted the nightly backup window by 30 minutes.

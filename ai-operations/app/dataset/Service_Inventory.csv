@@ -1,0 +1,17 @@
+service_id,service_name,domain,service_journey,sla_target,criticality,components
+SVC-SDWAN,SD-WAN,Enterprise Connectivity,Enterprise Connectivity,"99.5% availability, loss under 1%",Critical,WAN-EDGE-MUM-07 | WAN-EDGE-MUM-12 | WAN-EDGE-PUN-03 | WAN-EDGE-BLR-05
+SVC-ILL,Internet Leased Line,Enterprise Connectivity,Enterprise Connectivity,99.9% availability,Critical,
+SVC-SMARTNET,Smart Internet,Enterprise Connectivity,Enterprise Connectivity,99.5% availability,High,
+SVC-MPLS,MPLS / VPN,Enterprise Connectivity,Enterprise Connectivity,"99.9% availability, latency under 60ms",Critical,MPLS-PE-MUM-02
+SVC-MCLOUD,Managed Cloud,Cloud,Cloud Service Delivery,"99.9% availability, p95 under 800ms",Critical,CLD-NODE-PUN-04 | CLD-NODE-PUN-05 | CLD-NODE-BLR-02
+SVC-CCONN,Cloud Connect,Cloud,Cloud Service Delivery,99.9% availability,High,
+SVC-BDR,Backup / Disaster Recovery,Cloud,Cloud Service Delivery,"RPO 15m, RTO 4h",High,
+SVC-SFLO,Smartflo,Communication,Unified Communications,99.9% call completion,Critical,SBC-MUM-01
+SVC-SIP,SIP Trunk,Communication,Unified Communications,"99.9% availability, MOS above 4.0",Critical,SBC-BLR-02
+SVC-EVOICE,Enterprise Voice,Communication,Unified Communications,99.5% availability,High,
+SVC-MWIFI,Managed Wi-Fi,Managed Infrastructure,Managed Infrastructure,99.5% AP availability,High,WLC-PUN-01
+SVC-NOC,Network Operations,Managed Infrastructure,Managed Infrastructure,P1 response under 15m,Critical,
+SVC-IMON,Infrastructure Monitoring,Managed Infrastructure,Managed Infrastructure,99.9% collector uptime,Standard,
+SVC-MFW,Managed Firewall,Cybersecurity,Cybersecurity,"99.9% availability, policy sync under 5m",Critical,FW-DEL-01 | FW-MUM-03
+SVC-SOC,SOC Monitoring,Cybersecurity,Cybersecurity,Critical triage under 10m,Critical,
+SVC-EPS,Endpoint Security,Cybersecurity,Cybersecurity,99% agent coverage,High,EP-DEL-2291 | EP-DEL-2317

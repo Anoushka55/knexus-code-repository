@@ -1,0 +1,8 @@
+rec_id,kind,ci_id,discovered_id,site_id,detail,first_seen_at,risk,suggested_action,linked_problem_id
+REC-001,"Discovered, not in CMDB",EP-DEL-2291,EP-DEL-2291,Delhi-04,"First seen 3 days before the anchor via endpoint agent and firewall syslog. No asset record, no assigned owner.",2026-08-25 13:14:00,High,Register and assign owner; already isolated per the INC-4418 playbook.,INC-4418
+REC-002,"In CMDB, not seen",ASW-KOL-02,ASW-KOL-02,Kolkata-08,No SNMP response for 9 days. Possible decommission or loss of management connectivity.,2026-08-19 14:00:00,Medium,Confirm decommission or dispatch a field check.,
+REC-003,Attribute drift,WAN-EDGE-MUM-07,WAN-EDGE-MUM-07,Mumbai-01,Live discovery reads firmware 17.6.3. The CMDB asset record was updated to 17.6.5 after a planned upgrade (CHG-7702) that failed; the record was never rolled back.,2026-08-22 14:00:00,Medium,Correct the CMDB record and re-schedule the firmware upgrade.,INC-4417
+REC-004,Matched,FW-DEL-01,FW-DEL-01,Delhi-04,Configuration and firmware match the last discovery pass.,2026-08-28 10:56:00,Low,None.,
+REC-005,Matched,CLD-NODE-BLR-02,CLD-NODE-BLR-02,Bengaluru-03,Inventory and tags match the last discovery pass.,2026-08-28 13:52:00,Low,None.,
+REC-006,Matched,DSW-PUN-01,DSW-PUN-01,Pune-02,Configuration and firmware match the last discovery pass.,2026-08-28 13:39:00,Low,None.,
+REC-007,Matched,SBC-MUM-01,SBC-MUM-01,Mumbai-01,Configuration and firmware match the last discovery pass.,2026-08-28 10:56:00,Low,None.,

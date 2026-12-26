@@ -1,0 +1,14 @@
+ci_id,ci_class,site_id,services,customers,users_affected,recommendation
+TRANSPORT-SEG-MUM-W1,Circuit,Mumbai-01,SVC-MPLS | SVC-SDWAN | SVC-SFLO,Enterprise-A | Enterprise-C,1840,Add a redundant peer.
+DSW-KOL-01,Distribution Switch,Kolkata-08,SVC-SDWAN | SVC-SFLO,Enterprise-A | Enterprise-C | Enterprise-F,1730,Add a redundant peer switch.
+WAN-EDGE-PUN-03,WAN Edge,Pune-02,SVC-ILL | SVC-SDWAN | SVC-SFLO | SVC-SMARTNET,Enterprise-A | Enterprise-C,1510,Add a secondary WAN path.
+WAN-EDGE-BLR-05,WAN Edge,Bengaluru-03,SVC-SDWAN | SVC-SFLO,Enterprise-A | Enterprise-C,1510,Add a secondary WAN path.
+CKT-PUN-01-PRI,Circuit,Pune-02,SVC-ILL | SVC-SDWAN | SVC-SFLO | SVC-SMARTNET,Enterprise-A | Enterprise-C,1510,Add a redundant peer.
+CKT-BLR-01-PRI,Circuit,Bengaluru-03,SVC-SDWAN | SVC-SFLO,Enterprise-A | Enterprise-C,1510,Add a redundant peer.
+CLD-NODE-BLR-02,Compute Node,Bengaluru-03,SVC-BDR | SVC-CCONN | SVC-MCLOUD,Enterprise-A | Enterprise-D,730,Add a peer compute node and rebalance the workload.
+WRK-ORDER-PROC,Workload,Pune-02,SVC-CCONN | SVC-MCLOUD,Enterprise-A | Enterprise-D,730,Add a redundant peer.
+MPLS-PE-MUM-02,Provider Edge,Mumbai-01,SVC-MPLS,Enterprise-C,180,Add a secondary WAN path.
+EP-DEL-2291,Endpoint,Delhi-04,SVC-EPS | SVC-MFW | SVC-SOC,Enterprise-C | Enterprise-F,62,Add a redundant peer.
+ASW-DEL-01,Access Switch,Delhi-04,SVC-EPS | SVC-MFW | SVC-SOC,Enterprise-C | Enterprise-F,62,Dual-home dependent devices to a second access switch.
+FW-DEL-01,Firewall,Delhi-04,SVC-MFW | SVC-SOC,Enterprise-C | Enterprise-F,50,Add a clustered peer firewall.
+FW-MUM-03,Firewall,Mumbai-01,SVC-MFW,Enterprise-C | Enterprise-F,35,Add a clustered peer firewall.

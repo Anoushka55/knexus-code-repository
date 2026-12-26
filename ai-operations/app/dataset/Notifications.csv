@@ -1,0 +1,8 @@
+notification_id,channel,target,minutes_ago,problem_id,text
+NTF-INC-4420-TEAMS,Teams,#ops-notifications,2026-08-28 13:33:00,INC-4420,INC-4420: Capacity saturation building on Managed Cloud tier at Pune-02
+NTF-INC-4418-PD,PagerDuty,Security Operations (SOC),2026-08-28 13:27:00,INC-4418,Paged on-call for INC-4418 (P1): Coordinated authentication anomaly at Delhi-04
+NTF-INC-4418-TEAMS,Teams,#ops-p1-bridge,2026-08-28 13:27:00,INC-4418,INC-4418 opened a P1 bridge: Coordinated authentication anomaly at Delhi-04
+NTF-INC-4418-SLACK,Slack,#soc-triage,2026-08-28 13:27:00,INC-4418,Correlated case raised for INC-4418: Coordinated authentication anomaly at Delhi-04
+NTF-INC-4417-PD,PagerDuty,Network Operations,2026-08-28 13:15:00,INC-4417,Paged on-call for INC-4417 (P1): Primary WAN path degradation at Mumbai-01
+NTF-INC-4417-TEAMS,Teams,#ops-p1-bridge,2026-08-28 13:15:00,INC-4417,INC-4417 opened a P1 bridge: Primary WAN path degradation at Mumbai-01
+NTF-INC-4419-TEAMS,Teams,#ops-notifications,2026-08-28 12:58:00,INC-4419,INC-4419: Media path jitter on SIP trunk at Bengaluru-03
