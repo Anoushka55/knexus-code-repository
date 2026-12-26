@@ -1,0 +1,53 @@
+{
+  "name": "dc-cd-active",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3004",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "import:dataset": "node scripts/import-dataset.mjs",
+    "extend:dataset": "node scripts/extend-dataset.mjs",
+    "vendor:fonts": "node scripts/vendor-fonts.mjs",
+    "test:nexus": "node --import ./scripts/json-loader.mjs --test \"lib/nexus/*.test.mjs\" \"lib/cockpit/*.test.mjs\""
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.7",
+    "@react-three/fiber": "^9.6.1",
+    "@supabase/ssr": "^0.10.3",
+    "@supabase/supabase-js": "^2.105.4",
+    "@types/three": "^0.184.1",
+    "clsx": "^2.1.1",
+    "cobe": "^2.0.1",
+    "country-state-city": "^3.2.1",
+    "d3": "^7.9.0",
+    "framer-motion": "^12.38.0",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^4.2.1",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^1.14.0",
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-force-graph-2d": "^1.29.1",
+    "react-leaflet": "^5.0.0",
+    "react-leaflet-cluster": "^4.1.3",
+    "recharts": "^3.8.1",
+    "tailwind-merge": "^3.6.0",
+    "three": "^0.184.0",
+    "xlsx": "^0.18.5",
+    "zustand": "^5.0.13"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^9.0.0",
+    "eslint-config-next": "^15.1.0",
+    "exceljs": "^4.4.0",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.0"
+  }
+}
